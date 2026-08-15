@@ -403,10 +403,4 @@ I'm not claiming this is the root cause nor it will fix every amd card.
 
 I'm simply documenting the one thing that finally stopped my RX 6500 XT from black-screening whenever I tried to use 144Hz over HDMI on Linux.
 
-Good luck.
-
----
-
-## License
-
-MIT License
+## Good luck.
