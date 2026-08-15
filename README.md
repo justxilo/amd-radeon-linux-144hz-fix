@@ -226,7 +226,7 @@ Save the file:
 
 Regenerate GRUB.
 
-### Arch Linux / CachyOS
+### Arch based
 
 ```bash
 sudo grub-mkconfig -o /boot/grub/grub.cfg
